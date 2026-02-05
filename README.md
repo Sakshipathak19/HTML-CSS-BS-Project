@@ -32,22 +32,6 @@ It allows users to explore weekend trips and international trips, view detailed 
 - Bootstrap 5
 
 
- Project Structure
-
-TravelGo/
-│
-├── index.html
-├── weekend-trips.html
-├── international-trips.html
-├── booking.html
-├── profile.html
-├── css/
-│ └── style.css
-├── images/
-│ └── project images
-└── README.md
-
-
  Sample Itineraries Included (Weekend trips)
 
 - Goa
